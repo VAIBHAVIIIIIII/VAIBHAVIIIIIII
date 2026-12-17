@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+<title id="title">Vaibhavi Suhas Powar — engineer and creative thinker</title><desc id="desc">A warm amber spotlight on a dark burgundy stage, with editorial typography.</desc>
+<defs><radialGradient id="spot" cx="78%" cy="22%" r="85%"><stop stop-color="#713426"/><stop offset=".52" stop-color="#26151a"/><stop offset="1" stop-color="#100e12"/></radialGradient><linearGradient id="fold" x1="0" x2="1"><stop stop-color="#2e121e"/><stop offset=".45" stop-color="#8f3540"/><stop offset="1" stop-color="#36151e"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffe6cf" stroke-opacity=".065"/></pattern></defs>
+<rect width="1100" height="360" rx="18" fill="url(#spot)"/><rect x="1" y="1" width="1098" height="358" rx="18" fill="url(#grid)" stroke="#834a40" stroke-opacity=".7"/>
+<g opacity=".88"><path d="M770 0H1100V360H945L875 0" fill="url(#fold)"/><path d="M838 0H904L970 360H918Z" fill="#35101d" opacity=".6"/><path d="M943 0H1000L1045 360H992Z" fill="#35101d" opacity=".6"/><path d="M1050 0H1099V360H1070Z" fill="#35101d" opacity=".6"/></g>
+<g fill="none" stroke="#e9a474" stroke-opacity=".55"><circle cx="878" cy="182" r="110"/><circle cx="878" cy="182" r="88"/><path d="M738 182H1018M878 42V322"/></g><g stroke="#e9a474" stroke-width="2" fill="none"><path d="M853 157l-25 25 25 25m50-50 25 25-25 25m-14-65-22 80"/></g>
+<text x="55" y="61" font-family="monospace" font-size="15" letter-spacing="4" fill="#eca274">COMPUTER SCIENCE / IIT DELHI</text>
+<text x="51" y="139" font-family="Georgia,serif" font-size="67" fill="#fff3e2" letter-spacing="-3">Vaibhavi</text>
+<text x="51" y="211" font-family="Georgia,serif" font-size="66" font-style="italic" fill="#e4a277" letter-spacing="-3">Suhas Powar.</text>
+<path d="M56 241H650" stroke="#a1644d" stroke-opacity=".75"/><text x="56" y="281" font-family="Arial,sans-serif" font-size="22" fill="#f6e3cf">An engineer’s mind. A creator’s instinct.</text>
+<text x="56" y="319" font-family="monospace" font-size="13" letter-spacing="2" fill="#cba69a">SYSTEMS • APPLIED AI • PRODUCT ENGINEERING</text></svg>
