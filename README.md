@@ -1,37 +1,23 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Vaibhavi Suhas Powar — An engineer's mind. A creator's instinct." width="100%"/>
-</p>
+<img src="assets/overture.svg" width="100%" alt="Vaibhavi Suhas Powar · Computer Science at IIT Delhi · Systems, applied AI and theatre"/>
 
-<p align="center">
-  <a href="https://vaibhavi-portfolio-rosy.vercel.app/">Portfolio</a> · <a href="#selected-work">Selected work</a> · <a href="#engineering-notebook">Engineering notebook</a>
-</p>
+<p align="center"><a href="https://vaibhavi-portfolio-rosy.vercel.app/"><b>Portfolio ↗</b></a>　 ·　 <a href="#selected-work">Selected work</a>　 ·　 <a href="https://github.com/VAIBHAVIIIIIII?tab=repositories">All repositories</a></p>
 
-I study computer science at IIT Delhi. I’m interested in what happens when systems engineering, applied AI and thoughtful product design meet. Away from the IDE, I direct stories on stage.
+I’m Vaibhavi, a dual-degree CS student at IIT Delhi. I build tools for problems I’ve run into as a student, from assembling practice papers to figuring out where to apply for internships. Outside of code, I’ve directed a 15-member theatre team representing IIT Delhi at Inter-IIT.
 
 ## Selected work
 
-<a href="https://github.com/VAIBHAVIIIIIII/Qrafted"><img src="assets/qrafted.svg" alt="Qrafted — exam paper generation for coaching institutes" width="100%"/></a>
+<a href="https://github.com/VAIBHAVIIIIIII/Qrafted"><img src="assets/act-1.svg" width="100%" alt="Qrafted — exam paper generator"/></a>
 
-A multi-tenant web application with question banks, paper patterns, repetition-aware selection and reviewed AI-assisted question ingestion.
+**How do you write a fresh exam from a familiar question bank?** Qrafted picks questions by topic and difficulty, follows a paper pattern and checks for repeats. Teachers review AI-extracted questions before adding them to the bank.
 
-<a href="https://github.com/VAIBHAVIIIIIII/Out-of-Core-Query-engine"><img src="assets/query-engine.svg" alt="Beyond memory — an out-of-core query engine in Rust" width="100%"/></a>
+<a href="https://github.com/VAIBHAVIIIIIII/Out-of-Core-Query-engine"><img src="assets/act-2.svg" width="100%" alt="Out-of-core query engine in Rust"/></a>
 
-A team-built database execution engine for COL362, with a rule-based optimizer and disk-backed operators. The repository documents our contribution separately from the course harness.
+**What happens when a table won’t fit in 64 MB of RAM?** For our COL362 team project, we built a Rust query engine that moves data through a simulated disk. The challenge was to minimize disk reads and writes while matching SQLite row for row.
 
-<a href="https://github.com/VAIBHAVIIIIIII/OpportunityDesk"><img src="assets/opportunity-desk.svg" alt="OpportunityDesk — engineering opportunity discovery workspace" width="100%"/></a>
+<a href="https://github.com/VAIBHAVIIIIIII/OpportunityDesk"><img src="assets/act-3.svg" width="100%" alt="Opportunity Desk — internship discovery demo"/></a>
 
-A portfolio demo and research workspace for comparing engineering opportunities, exploring project ideas and preparing outreach.
-
-## Engineering notebook
-
-| Area | Explore |
-| :--- | :--- |
-| Data workflows | [Catalogue automation](https://github.com/VAIBHAVIIIIIII/excel-update) · [Churn prediction](https://github.com/VAIBHAVIIIIIII/churn-prediction) |
-| Product prototypes | [Jolly plant workflow](https://github.com/VAIBHAVIIIIIII/jolly-plant) |
-| Research interests | Systems · machine learning · open-source tooling |
-
-**Currently exploring:** how to make software more reliable, useful and easier to evaluate.
+**Where could I contribute as an intern?** I built a workspace to compare companies, sketch a project idea and draft a message around it. The demo uses sample data and keeps edits in your browser.
 
 ---
 
-<p align="center"><em>Some ideas belong on a stage. Others belong in a repository.</em></p>
+**More projects**　 [Catalogue automation](https://github.com/VAIBHAVIIIIIII/excel-update) · [Churn prediction](https://github.com/VAIBHAVIIIIIII/churn-prediction) · [Jolly plant workflow](https://github.com/VAIBHAVIIIIIII/jolly-plant)
