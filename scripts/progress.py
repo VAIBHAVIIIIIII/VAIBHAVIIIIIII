@@ -52,7 +52,7 @@ HEART = [".XX.XX.X",
 HW = len(HEART[0])
 
 
-def calendar(today=dt.date(2026, 12, 22), past_weeks=26, heart_start=dt.date(2026, 12, 27), counts=None):
+def calendar(today=dt.date(2026, 12, 22), past_weeks=52, heart_start=dt.date(2026, 12, 27), counts=None):
     this_sun = today - dt.timedelta(days=(today.weekday() + 1) % 7)
     first = this_sun - dt.timedelta(weeks=past_weeks - 1)
     hcol0 = past_weeks + (heart_start - this_sun).days // 7 - 1
@@ -70,7 +70,7 @@ def calendar(today=dt.date(2026, 12, 22), past_weeks=26, heart_start=dt.date(202
             if HEART[r][c] == "X":
                 day = heart_start + dt.timedelta(weeks=c, days=r)
                 heart_days[day] = True
-    X0, Y0, CELL, STEP = 100, 132, 15, 19
+    X0, Y0, CELL, STEP = 100, 132, 11, 13.5
     LEVEL = ["#1b2436", "#1f4d34", "#2b7a4b", "#3fae67", "#6fe08f"]
     cells, months = [], []
     last_m, last_c = None, -9
@@ -104,7 +104,7 @@ def calendar(today=dt.date(2026, 12, 22), past_weeks=26, heart_start=dt.date(202
         mt = mtot.get((sun.year, sun.month))
         lab.append(f'<text x="{X0 + c*STEP}" y="{Y0-28}" class="mono" font-size="11.5" fill="{INK}">{sun.strftime("%b")}</text>'
                    + (f'<text x="{X0 + c*STEP}" y="{Y0-12}" class="mono" font-size="10.5" fill="{FAINT}">{mt}</text>' if mt is not None else ""))
-    days_lab = "".join(f'<text x="{X0-12}" y="{Y0 + r*STEP + 11}" text-anchor="end" class="mono" font-size="10.5" fill="{FAINT}">{t}</text>' for r, t in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
+    days_lab = "".join(f'<text x="{X0-12}" y="{Y0 + r*STEP + 9}" text-anchor="end" class="mono" font-size="10" fill="{FAINT}">{t}</text>' for r, t in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
     tx = X0 + tcol * STEP + CELL / 2
     hx = X0 + hcol0 * STEP
     marks = (f'<path d="M{tx} {Y0+7*STEP+6} v10" stroke="{INK}"/><text x="{tx+6}" y="{Y0+7*STEP+30}" text-anchor="end" class="mono" font-size="11" fill="{INK}">today · {today.strftime("%d %b")}</text>'
@@ -123,7 +123,7 @@ def calendar(today=dt.date(2026, 12, 22), past_weeks=26, heart_start=dt.date(202
             streak += 1; d -= dt.timedelta(days=1)
     done = sum(1 for day in heart_days if day <= today and counts.get(day, 0) > 0)
     nxt = min((day for day in heart_days if day > today or counts.get(day, 0) == 0), default=None)
-    stats = [(str(total), f"commits since {first.strftime('%d %b')}", GREEN),
+    stats = [(str(total), "contributions in the last year", GREEN),
              ((f"{past[busiest]}", f"busiest day, {busiest.strftime('%a %d %b')}", BLUE) if past[busiest] else ("0", "busiest day so far", BLUE)),
              (f"{streak}", "day streak right now", YELLOW),
              (f"{done} / {len(heart_days)}", "heart squares filled", PINK)]
@@ -141,7 +141,7 @@ def calendar(today=dt.date(2026, 12, 22), past_weeks=26, heart_start=dt.date(202
     style = ".hb{animation:beat 1.6s ease-in-out infinite}@keyframes beat{0%,100%{stroke-opacity:.45}15%{stroke-opacity:1}30%{stroke-opacity:.6}45%{stroke-opacity:1}}"
     h = Y0 + 7 * STEP + 172
     body = (head(64, "PROGRESS", "every day, on a", "calendar", ORANGE) + "".join(lab) + days_lab + legend + lg + "".join(cells) + marks + "".join(st) + nxt_line)
-    return svg(h, f"My commits by day since {first.strftime('%d %b %Y')}, with a heart planned to finish on 14 Feb: {done} of {len(heart_days)} squares filled", body, style)
+    return svg(h, f"My contributions by day for the last year, with a heart planned to finish on 14 Feb: {done} of {len(heart_days)} squares filled", body, style)
 
 
 
