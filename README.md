@@ -32,7 +32,7 @@ print(*paper, sep="\n")
 </details>
 </details>
 
-<p align="center"><a href="#projects">01–06　projects ↓</a>　 ·　 <a href="#skyline">commit skyline ↓</a>　 ·　 <a href="https://vaibhavi-portfolio-rosy.vercel.app/">portfolio ↗</a></p>
+<p align="center"><a href="#projects">01–06　projects ↓</a>　 ·　 <a href="#skyline">commit skyline ↓</a>　 ·　 <a href="https://vaibcode-portfolio.vercel.app/">portfolio ↗</a></p>
 
 <a name="projects"></a>
 
