@@ -12,7 +12,7 @@
 
 <p align="center"><a href="#-"><img src="assets/talk.svg" width="100%" alt="How I communicate: writing for users, leading a crew, coordinating interviews"/></a></p>
 
-<p align="center"><a href="#-"><img src="assets/progress.svg" width="100%" alt="My contributions by day for the last year, with a heart I'm committing towards, finishing on 14 February"/></a></p>
+<!-- <p align="center"><a href="#-"><img src="assets/progress.svg" width="100%" alt="My contributions by day for the last year, with a heart I'm committing towards, finishing on 14 February"/></a></p> -->
 
 <p align="center"><a href="#-"><img src="assets/guestbook.svg" width="100%" alt="Guestbook"/></a></p>
 
