@@ -5,6 +5,7 @@ Reads the GitHub username from the VISITOR environment variable. With no VISITOR
 """
 import base64, html as H, json, os, re, sys
 from datetime import datetime, timezone
+import theme
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "guestbook.json")
@@ -72,7 +73,7 @@ def render(data):
     svg = svg_(150, f"Guestbook: {count} visitors have signed", body)
     svg = svg.replace("<svg ", '<svg width="960" height="150" ', 1)
     svg = re.sub(r"(<svg[^>]*>)", lambda m: m.group(1) + f"<style>{fontcss(svg)}</style>", svg, count=1)
-    open(os.path.join(ROOT, "assets", "guestbook.svg"), "w", encoding="utf-8").write(svg)
+    theme.write_both(svg, os.path.join(ROOT, "assets", "guestbook.svg"))
 
 
 def svg_(h, label, body):

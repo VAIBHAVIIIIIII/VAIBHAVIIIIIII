@@ -1,10 +1,11 @@
-"""Redraws assets/progress.svg: commits by day for the last 26 weeks, with the 14 Feb heart.
+"""Redraws assets/progress.svg: commits by day for the last year, in GitHub's dark and light colours, with the 14 Feb heart.
 
 Run by .github/workflows/progress.yml. Reads the contribution calendar through GitHub's
 GraphQL API (GH_TOKEN). Without a token or on any error it leaves the old picture alone.
 """
 import base64, html as H, json, os, random, re, sys, urllib.request
 import datetime as dt
+import theme
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOGIN = "VAIBHAVIIIIIII"
@@ -172,7 +173,7 @@ def fetch(token, start, end):
 def main():
     today = dt.datetime.now(dt.timezone.utc).date()
     this_sun = today - dt.timedelta(days=(today.weekday() + 1) % 7)
-    first = this_sun - dt.timedelta(weeks=25)
+    first = this_sun - dt.timedelta(weeks=51)
     token = os.environ.get("GH_TOKEN", "")
     if not token:
         sys.exit("no GH_TOKEN; leaving assets/progress.svg as it is")
@@ -183,8 +184,8 @@ def main():
     svg = calendar(today=today, counts=counts)
     h = re.search(r'viewBox="0 0 960 ([\d.]+)"', svg).group(1)
     svg = svg.replace("<svg ", f'<svg width="960" height="{h}" ', 1).replace("<style>", "<style>" + fontcss(svg), 1)
-    open(os.path.join(ROOT, "assets", "progress.svg"), "w", encoding="utf-8").write(svg)
-    print("progress.svg redrawn for", today)
+    theme.write_both(svg, os.path.join(ROOT, "assets", "progress.svg"))
+    print("progress.svg and progress-light.svg redrawn for", today)
 
 
 if __name__ == "__main__":

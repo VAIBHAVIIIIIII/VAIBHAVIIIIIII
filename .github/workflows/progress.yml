@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/progress.py", ".github/workflows/progress.yml"]
+    paths: ["scripts/progress.py", "scripts/theme.py", ".github/workflows/progress.yml"]
 
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
         run: python3 scripts/progress.py
       - name: Commit it
         run: |
-          git add assets/progress.svg
+          git add assets/progress.svg assets/progress-light.svg
           git diff --cached --quiet && exit 0
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Redraw the commit calendar'
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
